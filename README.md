@@ -63,6 +63,12 @@ tests/
 
 The interface uses Qt widgets and signals, with domain logic and an in-memory repository separated from presentation. The production application uses a MariaDB database on a Debian server and SSH connectivity, but those components are **not included** in this repository.
 
+## Windows download
+
+A portable Windows x64 package is published from the GitHub Releases page. Download and extract `CantinaRR-Demo-Windows-x64.zip`, then launch `CantinaRR-Demo.exe`. No Python installation or database setup is required.
+
+The package is built by GitHub Actions from a version tag. To publish a new demo package, push a tag such as `v0.1.0-demo`. The build runs the tests, bundles the Qt application and assets, and attaches the ZIP to the release. You may see a Windows SmartScreen prompt because the executable is not code-signed.
+
 ## Tests
 
 ```powershell
